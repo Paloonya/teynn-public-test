@@ -1,11 +1,11 @@
 {
-  "version": "0.1.4",
+  "version": "0.1.16",
   "notes": "Сборка публичного теста teynn для Linux.",
-  "pub_date": "2026-12-11T13:28:21.140Z",
+  "pub_date": "2026-12-12T05:53:20.572Z",
   "platforms": {
     "linux-x86_64": {
-      "url": "https://github.com/Paloonya/teynn-public-test/releases/download/linux-v0.1.4/teynn-linux-x64-public-test-0.1.4.AppImage",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWWk5MHRwcjdmcGNDU0FTdUZpSXQrbzRSN2gxRDBTREdkYWxmbVorcjloZUlOMWhXRVd2K2p1bUVGUEJiS3k3QXdvNm0rQUZ1endXdi9uZlJIRmtYNGtqM1FTV1pNancwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTk1NzAwCWZpbGU6dGV5bm4gUHVibGljIFRlc3RfMC4xLjRfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjowLjEuNAprU2xnajVoamtUK21VTmM0dE5MdVFza09lTi9QRjdGSkVHdVRSdnRySCtqNDZFdmVkeGwrVjZ5U2ZaT3ZvZHp1WTZCYTZheWJjZUQ5RXppa2FSbWxCZz09Cg=="
+      "url": "https://github.com/Paloonya/teynn-public-test/releases/download/linux-v0.1.16/teynn-linux-x64-public-test-0.1.16.AppImage",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWWk5MHRwcjdmcFhHM2dvUUUyRDVWZTdEQm5NeFRtR1RackpuVEZ2RXljMk5zNmNHaFJEeTUwSEx1WndCNCtMd1pZNXUwRUVoUzdBRzFpTCtUVDBPTnRZMWFEN08vMkE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDU0ODAwCWZpbGU6Y2FuZGlkYXRlLkFwcEltYWdlCXZlcnNpb246MC4xLjE2CmdjelN0UXduemJ5OEFlNkJHZ1U0WkwrVlZmVjlOZ2J0MEY5U3poYWRhYVUwY294bjFQSkJvZ1M4TFlTZjdIYVJmS0Z2ZEFtcEMwVlR5YzNJTUhyZEN3PT0K"
     }
   }
 }
